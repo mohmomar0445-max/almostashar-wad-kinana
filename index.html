@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17212b">
+  <title>المستشار ود كنانة</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f2f4f7;
+      color: #17212b;
+    }
+    header {
+      background: #17212b;
+      color: white;
+      padding: 24px 18px;
+      border-bottom: 5px solid #f4bd24;
+    }
+    header h1 { margin: 0 0 8px; font-size: 24px; }
+    header p { margin: 0; color: #d8dee5; }
+    main { padding: 18px; max-width: 850px; margin: auto; }
+    .welcome {
+      background: white;
+      border-radius: 12px;
+      padding: 18px;
+      margin-bottom: 18px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+    .item {
+      background: white;
+      border-radius: 12px;
+      padding: 20px 12px;
+      text-align: center;
+      border: 1px solid #e0e4e8;
+    }
+    .item strong { display: block; margin-top: 8px; }
+    .icon { font-size: 30px; }
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #66717d;
+    }
+    @media (min-width: 600px) {
+      .grid { grid-template-columns: repeat(3, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>المستشار ود كنانة</h1>
+    <p>نظام إدارة وصيانة الآليات الثقيلة</p>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <h2>مرحباً بك في نظام الإدارة</h2>
+      <p>منصة متكاملة لإدارة الآليات والصيانة والعملاء وقطع الغيار.</p>
+    </section>
+
+    <section class="grid">
+      <div class="item"><span class="icon">🚜</span><strong>الآليات والمعدات</strong></div>
+      <div class="item"><span class="icon">🔧</span><strong>أوامر الصيانة</strong></div>
+      <div class="item"><span class="icon">📅</span><strong>الصيانة الدورية</strong></div>
+      <div class="item"><span class="icon">👥</span><strong>العملاء</strong></div>
+      <div class="item"><span class="icon">⚙️</span><strong>قطع الغيار والمخزون</strong></div>
+      <div class="item"><span class="icon">🧾</span><strong>الفواتير والمصروفات</strong></div>
+      <div class="item"><span class="icon">📊</span><strong>التقارير</strong></div>
+      <div class="item"><span class="icon">💱</span><strong>الجنيه السوداني والدولار</strong></div>
+    </section>
+  </main>
+
+  <footer>جميع الحقوق محفوظة © المستشار ود كنانة</footer>
+</body>
+</html>
